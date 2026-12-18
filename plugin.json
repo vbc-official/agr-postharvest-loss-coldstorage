@@ -1,0 +1,17 @@
+{
+  "name": "agr-postharvest-loss-coldstorage",
+  "displayName": "Giảm tổn thất sau thu hoạch, sơ chế và bảo quản kho lạnh nông sản",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/agr-postharvest-loss-coldstorage",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Giảm tổn thất sau thu hoạch, sơ chế và bảo quản kho lạnh nông sản - thiết lập quy trình thu hoạch đúng độ chín, làm mát nhanh (pre-cooling) | AI Skill Nông nghiệp OCOP & ESG",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill agr-postharvest-loss-coldstorage cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho agr-postharvest-loss-coldstorage"
+  ]
+}
